@@ -4,6 +4,6 @@ For test purposes:
 3. [H] Mount the file system of the Beaglebone; sshfs debian@<IP>: <local-mountpoint> where local-mountpoint is the folder on your system through which you will access the BeagleBone file system
 4. [H] Copy the repo onto the BeagleBone
 5. [BBB] Compile the imu demo file; make MAIN = demo_mpu9250.cpp
-6. [BBB] Run the imu demo file; sudo /hyped -v -d
+6. [BBB] Run the imu demo file; sudo ./hyped -v -d
 Note: to check that sensor is connected properly: [BBB] i2cdetect -r -y 2
 Note: to connect to the imu over i2c you need four pins: ground (GND), power supply(VCC), clock(SCL) and data(SDA). Google beaglebone pinout will give you a diagram of where each pin goes on the board. They are labeled on the imu
