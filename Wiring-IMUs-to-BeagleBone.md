@@ -6,7 +6,7 @@ Connections needed:
 Connect all IMUs with broadcasting wiring to IMU as follows:
 * **SCL** of BeagleBone connects to **SCL** of IMUs
 * **D0** of BeagleBone connects to **AD0** of IMUs
-* **D1** of BeagleBone connects to **ADA** of IMUs
+* **D1** of BeagleBone connects to **SDA** of IMUs
 
 Additionally each IMU needs an individual address (**(N)CS** on the IMUs).
 These need to be connected to the **GPIO_XY** ports of the BeagleBone (first is GPIO_66 on port 7 of the second connector board). Each IMU needs its own GPIO port used to address the sensor in the code!
