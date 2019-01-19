@@ -1,5 +1,5 @@
 For test purposes:
-1. [H] ssh onto the Beaglebone using ssh debian<IP> to make sure you're connected; ip - 192.168.7.2 for windows, 192.168.6.2 for mac; password - temppwd
+1. [H] ssh onto the Beaglebone using ssh debian<IP> to make sure you're connected; ip - 192.168.7.2 for windows, 192.168.6.2 for mac; password - temppwd or spacex
 2. [H] Clone the hyped-2018 repo, branch - mpu_i2c ; git clone https://github.com/Hyp-ed/hyped-2018.git
 3. [H] Mount the file system of the Beaglebone; sshfs debian@<IP>: <local-mountpoint> where local-mountpoint is the folder on your system through which you will access the BeagleBone file system
 4. [H] Copy the repo onto the BeagleBone
