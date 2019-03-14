@@ -16,6 +16,12 @@ Connect **all** IMUs to Beaglebone as follows:
 
 ### Power
 
-Use DC 5V power supply, connect 5V to red rail (lower) and GND to black rail (upper). *Do not* connect Beaglebone to 5V rail, power separately! *Do* connect *DGND* of Beaglebone to GND rail for common ground point.
+Connect **5V DC** power supply as follows:
+* **5V** to **red rail**
+* **GND** to **black rail** (black wire, blue line)
+* **DGND** Beaglebone to **black rail**
+
+**Do not** connect Beaglebone to 5V rail, power separately!
+
 
 For entire visualisation of BeagleBone ports, see [BeagleBone Pinout](http://www.toptechboy.com/wp-content/uploads/2015/06/beaglebone-black-pinout.jpg).
