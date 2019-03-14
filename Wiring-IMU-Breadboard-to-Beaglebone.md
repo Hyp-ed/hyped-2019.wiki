@@ -9,7 +9,7 @@ Connect **one** IMU to Beaglebone as follows:
 
 ### Chip select
 
-All IMUs must be assigned an individual address. **GPIO_XY** corresponds to address **XY**, so when creating IMU object in script use `MPU9250(log, **XY**, 0x08, 0x00)`, e.g. if connected to **GPIO_66**, create IMU object as `MPU9250(log, **66**, 0x08, 0x00)'.
+All IMUs must be assigned an individual address. **GPIO_XY** corresponds to address **XY**, so when creating IMU object in script use `MPU9250(log, **XY**, 0x08, 0x00)`, e.g. if connected to **GPIO_66**, create IMU object as `MPU9250(log, **66**, 0x08, 0x00)`.
 
 Connect **all** IMUs to Beaglebone as follows:
 * **GPIO_XY** of Beaglebone connects to **(N)CS** of IMUs
