@@ -3,7 +3,7 @@
 **SCL** (clock), **SDA** and **AD0** for all IMUs connected in a bus so only have to be connected to Beaglebone from a single IMU.
 
 Connect **one** IMU to Beaglebone as follows:
-* **SPIO_SLCL** of BeagleBone connects to **SCL** of IMU
+* **SPIO_SLCK** of BeagleBone connects to **SCL** of IMU
 * **SPIO_D0** of BeagleBone connects to **AD0** of IMU
 * **SPIO_D1** of BeagleBone connects to **SDA** of IMU
 
